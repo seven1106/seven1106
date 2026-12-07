@@ -1,102 +1,119 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=Seven%20Nguyen&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Builder%20%E2%80%A2%20Systems%20%26%20Full-Stack%20Engineer&descSize=18&descAlignY=60&descColor=bae6fd&animation=fadeIn" width="100%" alt="Seven Nguyen Banner" />
+  <img src="./assets/hero.svg" width="100%" alt="Seven Nguyen — AI Product Builder & Systems Engineer" />
 </div>
 
 <p align="center">
   <a href="https://github.com/seven1106">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=65&lines=Hi%2C+I'm+Nguy%E1%BB%85n+Th%C3%A0nh+Th%E1%BA%A5t+(Seven+Nguyen)+from+Vietnam+%F0%9F%87%BB%F0%9F%87%B3;Building+AI+Creative+Studios%2C+Rust+Desktop+Tools+%26+Full-Stack+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=42&lines=Shipping+AI+Creative+Studios%2C+Rust+Desktop+Tools+%26+Full-Stack+Apps;Bridging+Generative+AI%2C+Native+Performance+%26+Cross-Platform+UX;45%2B+Public+%26+Private+Repositories+%E2%80%A2+Always+Building+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:ntt601120@gmail.com"><img src="https://img.shields.io/badge/Email-ntt601120%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Vietnam-10b981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Vietnam" />
-  <img src="https://img.shields.io/badge/Public%20%26%20Private%20Repos-45%2B-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repos-45%2B%20Public%20%26%20Private-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   <img src="https://komarev.com/ghpvc/?username=seven1106&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
 </p>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Divider" />
+</div>
 
-### 👨‍💻 About Me
+<div align="center">
+  <img src="./assets/projects-map.svg" width="100%" alt="Engineering Pillars" />
+</div>
 
-I am a **Software & AI Product Engineer** passionate about shipping end-to-end tools that bridge **generative AI**, **native desktop performance**, **cross-platform mobile**, and **scalable web backends**.
+<br />
 
-- 🚀 **Currently exploring:** Rust + Tauri v2 desktop automation ([GhostDroid](https://github.com/seven1106/ghostdroid)), programmatic video & storytelling pipelines (Gemini + Remotion + FFmpeg), and multi-agent SaaS architectures.
-- 🧠 **Engineering focus:** Turning complex AI workflows (text-to-video, AI writing, vision restoration, automated media rendering) into polished, production-ready products across Windows, Web, and Mobile.
-- 📫 **Reach me at:** [`ntt601120@gmail.com`](mailto:ntt601120@gmail.com)
-
----
-
-### 🧭 Engineering Pillars
+### 🚀 Projects Overview (Public & Private)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎬 Generative AI & Creative Media Studios</h4>
+      <h4>⚙️ Desktop, Systems &amp; Hardware Tools</h4>
       <p>
-        Architecting end-to-end AI creation suites powered by <strong>Google Gemini</strong>, <strong>RunwayML</strong>, <strong>Runware</strong>, <strong>Remotion</strong>, and <strong>FFmpeg</strong> — spanning text-to-video studios, AI scene composers, slide deck generators, AI novel platforms, and Python computer-vision watermark/object removal engines.
+        Built <strong><a href="https://github.com/seven1106/ghostdroid">GhostDroid</a></strong> (<code>Rust</code> · <code>Tauri v2</code> · <code>React</code> · <code>ADB/Scrcpy</code>) — a Windows companion app for headless Android phones featuring one-click &amp; auto-connect USB RNDIS tethering, screen-off mirroring, smart OTP/notification extraction, two-way file transfer, and multi-device switching.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ Systems, Desktop & Hardware Companion Apps</h4>
+      <h4>🎬 AI Video, Storyboarding &amp; Render Pipelines</h4>
       <p>
-        Building fast, low-overhead native desktop utilities using <strong>Rust</strong>, <strong>Tauri v2</strong>, <strong>Electron</strong>, <strong>ADB</strong>, and <strong>Scrcpy</strong> — including headless Android control, RNDIS USB network tethering, real-time notification/OTP extraction, and Windows system integration.
+        Created generative video &amp; media studios including <strong><a href="https://github.com/seven1106/Seatek-T2V">Seatek-T2V</a></strong> (<code>RunwayML</code> · <code>Runware</code> · <code>Capacitor</code>) plus private <code>Remotion</code>, <code>FFmpeg</code>, Cloudflare Containers, and Gemini-powered video/livestream production suites (<code>openstory</code>, <code>sea-video-studio</code>, <code>ai-video-scene-composer</code>, <code>template-render-server</code>, <code>Seatek-Studio</code>, <code>seatek-ai-livestream</code>).
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 Cross-Platform Mobile & Full-Stack Web</h4>
+      <h4>✍️ AI Writing, Storytelling &amp; Slide Engines</h4>
       <p>
-        Delivering responsive apps with <strong>TypeScript</strong>, <strong>React</strong>, <strong>Flutter (BLoC / Clean Architecture)</strong>, <strong>Capacitor</strong>, <strong>Kotlin</strong>, <strong>Node.js / Bun</strong>, and <strong>Spring Boot</strong> — backed by SQLite, LibSQL/Drizzle, Firebase, and Dockerized services.
+        Developed cross-platform Gemini AI writing studio <strong><a href="https://github.com/seven1106/seatek-magic-writer">Seatek Magic Writer</a></strong> (<code>Web</code> · <code>Electron</code> · <code>Android</code>), alongside private long-form AI novel authoring (<code>sea-novel-ai</code>) and prompt-to-slide presentation (<code>idea-to-presentation</code>) platforms.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Agentic Workflows & Enterprise Platforms</h4>
+      <h4>🧼 AI Computer Vision &amp; Machine Learning</h4>
       <p>
-        Designing monorepo platforms (<strong>Turborepo + pnpm</strong>), AI auto-sales & agency automation tooling, headless CMS deployments (<strong>Directus + Docker</strong>), e-learning platforms, and custom <strong>Odoo / PHP</strong> business integrations.
+        Built Python AI watermark &amp; object removal applications and release pipelines (<code>WatermarkRemover-AI</code>, <code>AI-Remover</code>), as well as computer-vision &amp; neural-network projects (<strong><a href="https://github.com/seven1106/Mask_detector">Mask Detector</a></strong>, <strong><a href="https://github.com/seven1106/age_predictor_application">Age Predictor</a></strong>, <strong><a href="https://github.com/seven1106/ANN-Classifier">ANN Classifier</a></strong>).
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 Mobile &amp; Full-Stack Web Applications</h4>
+      <p>
+        Engineered Flutter apps with Clean Architecture &amp; BLoC (<strong><a href="https://github.com/seven1106/Flutter-BLoC-TDD-Clean-Architecture">BLoC TDD</a></strong>, <strong><a href="https://github.com/seven1106/Flutter-E-commerce-App">E-Commerce</a></strong> + <strong><a href="https://github.com/seven1106/Nodejs-E-commerce-App-Server">Node.js Server</a></strong>, <strong><a href="https://github.com/seven1106/FlutterFirebaseSocialApp">Firebase Social</a></strong>), Kotlin Android (<strong><a href="https://github.com/seven1106/CTUT-Student">CTUT-Student</a></strong>), and Java Spring apps (<strong><a href="https://github.com/seven1106/spring_store">Spring Store</a></strong>, <strong><a href="https://github.com/seven1106/Spring-Food">Spring Food</a></strong>).
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏢 SaaS Monorepos, Automation &amp; Enterprise</h4>
+      <p>
+        Architected <code>Turborepo</code> + <code>pnpm</code> multi-app workspaces, AI auto-sales &amp; design platforms, Dockerized <code>Directus</code> CMS infrastructure, e-learning portals, and custom <code>Odoo</code> / <code>PHP</code> business integrations.
       </p>
     </td>
   </tr>
 </table>
 
----
-
-### 🚀 Projects Overview (Public & Private)
-
-> A snapshot of the systems, AI studios, and applications I have built across both public open-source repositories and private product labs:
-
-- **⚙️ Desktop, Systems & Hardware Companion:** Built **[GhostDroid](https://github.com/seven1106/ghostdroid)** (`Rust` + `Tauri v2` + `React` + `ADB/Scrcpy`) for headless Android control, one-click & auto-connect USB RNDIS tethering, screen-off mirroring, smart OTP/notification sync, two-way file transfers, and multi-device switching.
-- **🎬 AI Video, Storyboarding & Render Pipelines:** Created text-to-video and programmatic media studios including **[Seatek-T2V](https://github.com/seven1106/Seatek-T2V)** (`RunwayML` / `Runware` + `Capacitor`) alongside private Remotion, FFmpeg, Cloudflare Containers, and Gemini-powered video/livestream production suites (`openstory`, `sea-video-studio`, `ai-video-scene-composer`, `template-render-server`, `Seatek-Studio`, `seatek-ai-livestream`).
-- **✍️ AI Writing, Storytelling & Presentation Engines:** Developed cross-platform Gemini AI writing studio **[Seatek Magic Writer](https://github.com/seven1106/seatek-magic-writer)** (`Web` / `Electron` / `Android`), plus private long-form AI novel authoring (`sea-novel-ai`) and prompt-to-slide presentation (`idea-to-presentation`) platforms.
-- **🧼 AI Computer Vision & ML:** Built Python AI watermark/object removal suites (`WatermarkRemover-AI`, `AI-Remover`) as well as computer-vision and neural-network projects (**[Mask Detector](https://github.com/seven1106/Mask_detector)**, **[Age Predictor](https://github.com/seven1106/age_predictor_application)**, **[ANN Classifier](https://github.com/seven1106/ANN-Classifier)**).
-- **📱 Mobile & Full-Stack Web Applications:** Engineered Flutter apps with Clean Architecture & BLoC (**[Flutter BLoC TDD](https://github.com/seven1106/Flutter-BLoC-TDD-Clean-Architecture)**, **[Flutter E-Commerce](https://github.com/seven1106/Flutter-E-commerce-App)** + **[Node.js Server](https://github.com/seven1106/Nodejs-E-commerce-App-Server)**, **[Flutter Firebase Social](https://github.com/seven1106/FlutterFirebaseSocialApp)**), Kotlin Android (**[CTUT-Student](https://github.com/seven1106/CTUT-Student)**), and Java Spring commerce apps (**[Spring Store](https://github.com/seven1106/spring_store)**, **[Spring Food](https://github.com/seven1106/Spring-Food)**).
-- **🏢 SaaS Monorepos, Automation & Enterprise Systems:** Architected Turborepo + `pnpm` multi-app workspaces, AI auto-sales & design platforms, Dockerized Directus CMS infrastructure, e-learning portals, and custom Odoo/PHP business integrations.
-
----
-
-### 🛠️ Tech Stack
-
 <div align="center">
-
-#### Languages & Runtimes
-<img src="https://skillicons.dev/icons?i=ts,js,rust,py,dart,java,kotlin,php,nodejs,bun" alt="Languages and Runtimes" />
-
-#### Frontend, Desktop & Mobile
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,electron,tauri,flutter" alt="Frontend, Desktop and Mobile" />
-
-#### Backend, Data & DevOps
-<img src="https://skillicons.dev/icons?i=express,spring,sqlite,firebase,docker,nginx,git,github" alt="Backend, Data and DevOps" />
-
+  <img src="./assets/divider.svg" width="100%" alt="Divider" />
 </div>
 
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20Media%20%E2%80%A2%20Rust%20%2B%20Tauri%20%E2%80%A2%20Full--Stack%20TypeScript-0ea5e9?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Always%20Shipping-Build%20%E2%86%92%20Test%20%E2%86%92%20Automate-10b981?style=flat-square" alt="Always Shipping" />
-</p>
+### 🛠️ Tech Stack Arsenal
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <b>Languages &amp; Runtimes</b><br /><br />
+        <img src="https://skillicons.dev/icons?i=ts,js,rust,py,dart,java,kotlin,php,nodejs,bun&perline=5" alt="Languages and Runtimes" />
+      </td>
+      <td align="center" width="33%">
+        <b>Frontend, Desktop &amp; Mobile</b><br /><br />
+        <img src="https://skillicons.dev/icons?i=react,vite,tailwind,electron,tauri,flutter&perline=3" alt="Frontend, Desktop and Mobile" />
+      </td>
+      <td align="center" width="33%">
+        <b>Backend, Data &amp; DevOps</b><br /><br />
+        <img src="https://skillicons.dev/icons?i=express,spring,sqlite,firebase,docker,nginx,git,github&perline=4" alt="Backend, Data and DevOps" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="Divider" />
+</div>
+
+### 📊 Live GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seven1106&theme=tokyonight" width="88%" alt="GitHub Profile Summary" />
+  <br /><br />
+  <a href="https://github.com/seven1106">
+    <img src="https://streak-stats.demolab.com?user=seven1106&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117" height="175" alt="GitHub Streak" />
+  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seven1106&theme=tokyonight" height="175" alt="Repos Per Language" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:070b14&height=115&section=footer&text=Let's%20Build%20Something%20Remarkable%20%E2%9A%A1&fontSize=18&fontColor=bae6fd&fontAlignY=72" width="100%" alt="Footer Wave" />
 </div>

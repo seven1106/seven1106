@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="1200" height="18" fill="none">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="1" />
+      <stop offset="75%" stop-color="#34d399" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="8" width="1200" height="2" rx="1" fill="url(#lineGrad)" />
+  <circle cx="600" cy="9" r="4" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite" />
+    <animate attributeName="r" values="3.2;4.8;3.2" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+</svg>

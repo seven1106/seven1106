@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111b2e" />
+      <stop offset="100%" stop-color="#0b1220" />
+    </linearGradient>
+  </defs>
+  <style>
+    .h { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 700; font-size: 16px; fill: #f8fafc; }
+    .p { font-family: 'Segoe UI', -apple-system, sans-serif; font-weight: 400; font-size: 12.5px; fill: #94a3b8; }
+    .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 600; }
+  </style>
+
+  <!-- Card 1: AI Media -->
+  <g transform="translate(0, 8)">
+    <rect width="286" height="158" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#38bdf8" fill-opacity="0.14" />
+    <text x="27" y="43" font-size="20">🎬</text>
+    <text x="68" y="34" class="h">AI Media &amp; Video</text>
+    <text x="68" y="52" class="tag" fill="#38bdf8">Gemini • Remotion • Runway</text>
+    <text x="18" y="84" class="p">Generative video studios, scene</text>
+    <text x="18" y="102" class="p">composers, AI livestreaming,</text>
+    <text x="18" y="120" class="p">render servers &amp; CV restoration.</text>
+    <rect x="18" y="138" width="64" height="3" rx="1.5" fill="#38bdf8" />
+  </g>
+
+  <!-- Card 2: Systems & Desktop -->
+  <g transform="translate(304, 8)">
+    <rect width="286" height="158" rx="14" fill="url(#cardBg)" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#818cf8" fill-opacity="0.14" />
+    <text x="27" y="43" font-size="20">⚙️</text>
+    <text x="68" y="34" class="h">Desktop &amp; Systems</text>
+    <text x="68" y="52" class="tag" fill="#a5b4fc">Rust • Tauri v2 • Scrcpy</text>
+    <text x="18" y="84" class="p">Native Windows companion apps,</text>
+    <text x="18" y="102" class="p">ADB/USB RNDIS automation,</text>
+    <text x="18" y="120" class="p">Electron &amp; hardware controls.</text>
+    <rect x="18" y="138" width="64" height="3" rx="1.5" fill="#818cf8" />
+  </g>
+
+  <!-- Card 3: Mobile & Web -->
+  <g transform="translate(608, 8)">
+    <rect width="286" height="158" rx="14" fill="url(#cardBg)" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#34d399" fill-opacity="0.14" />
+    <text x="27" y="43" font-size="20">📱</text>
+    <text x="68" y="34" class="h">Mobile &amp; Full-Stack</text>
+    <text x="68" y="52" class="tag" fill="#6ee7b7">Flutter • React • Spring</text>
+    <text x="18" y="84" class="p">Clean Architecture mobile apps,</text>
+    <text x="18" y="102" class="p">Kotlin Android, Node.js/Bun APIs,</text>
+    <text x="18" y="120" class="p">Capacitor &amp; real-time Firebase.</text>
+    <rect x="18" y="138" width="64" height="3" rx="1.5" fill="#34d399" />
+  </g>
+
+  <!-- Card 4: Agentic & SaaS -->
+  <g transform="translate(912, 8)">
+    <rect width="286" height="158" rx="14" fill="url(#cardBg)" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#f59e0b" fill-opacity="0.14" />
+    <text x="27" y="43" font-size="20">🤖</text>
+    <text x="68" y="34" class="h">Agentic &amp; SaaS</text>
+    <text x="68" y="52" class="tag" fill="#fcd34d">Turborepo • Docker • ERP</text>
+    <text x="18" y="84" class="p">Multi-app monorepos, AI auto-sales</text>
+    <text x="18" y="102" class="p">&amp; writing engines, Directus CMS,</text>
+    <text x="18" y="120" class="p">e-learning &amp; Odoo integrations.</text>
+    <rect x="18" y="138" width="64" height="3" rx="1.5" fill="#f59e0b" />
+  </g>
+</svg>
