@@ -62,30 +62,16 @@ I am a **Software & AI Product Engineer** passionate about shipping end-to-end t
 
 ---
 
-### 🌟 Featured Open-Source & Public Projects
+### 🚀 Projects Overview (Public & Private)
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **[GhostDroid](https://github.com/seven1106/ghostdroid)** | `Rust` `Tauri v2` `React` `TypeScript` `ADB` `Scrcpy` | Windows desktop companion for headless Android phones (even with broken screens): one-click USB RNDIS tethering + auto-connect, `--turn-screen-off` mirroring, UHID/SDK mouse modes, notification & smart OTP extraction, two-way file manager, and multi-device switching. |
-| **[Seatek Magic Writer](https://github.com/seven1106/seatek-magic-writer)** | `TypeScript` `React` `Gemini AI` `Electron` `Capacitor` | Cross-platform AI writing & creative assistant running seamlessly across Web, Windows Desktop (Electron), and Android (Capacitor). |
-| **[Seatek-T2V](https://github.com/seven1106/Seatek-T2V)** | `TypeScript` `React` `RunwayML` `Runware` `Capacitor` | Text-to-Video & Image-to-Video generator studio integrating RunwayML and Runware SDKs with mobile-ready packaging. |
-| **[Flutter BLoC TDD Clean Architecture](https://github.com/seven1106/Flutter-BLoC-TDD-Clean-Architecture)** | `Dart` `Flutter` `BLoC` | Reference mobile architecture applying Test-Driven Development, BLoC state management, and Clean Architecture layers. |
-| **[Flutter E-Commerce](https://github.com/seven1106/Flutter-E-commerce-App) & [Node.js Server](https://github.com/seven1106/Nodejs-E-commerce-App-Server)** | `Flutter` `Node.js` `JavaScript` | Full-stack mobile e-commerce client and RESTful backend API server. |
-| **[Flutter Firebase Social App](https://github.com/seven1106/FlutterFirebaseSocialApp)** | `Flutter` `Dart` `Firebase` | Real-time social networking mobile application built with Flutter and Firebase. |
-| **[Spring Store](https://github.com/seven1106/spring_store) & [Spring Food](https://github.com/seven1106/Spring-Food)** | `Java` `Spring` `JavaScript` | Web commerce & food ordering applications powered by Java Spring backend services. |
-| **[CTUT-Student](https://github.com/seven1106/CTUT-Student)** | `Kotlin` `Android` | Native Kotlin Android utility app built for university students. |
-| **[Mask Detector](https://github.com/seven1106/Mask_detector) & [Age Predictor](https://github.com/seven1106/age_predictor_application)** | `Python` `Jupyter` `ML/CV` | Computer-vision & neural-network experiments for face mask detection, age prediction, and ANN classification. |
+> A snapshot of the systems, AI studios, and applications I have built across both public open-source repositories and private product labs:
 
----
-
-### 🔐 Inside My Private R&D Lab
-
-> Beyond public repositories, a large part of my engineering work lives in private product labs covering AI media production, automation, and SaaS infrastructure:
-
-- **🎥 AI Video, Storyboarding & Render Pipelines:** Programmatic video studios and cloud/local render servers built on **Remotion**, **FFmpeg**, **Cloudflare Containers**, **Better Auth**, and **Google Gemini** (`openstory`, `sea-video-studio`, `ai-video-scene-composer`, `template-render-server`, `Seatek-Studio`, `seatek-ai-livestream`).
-- **✍️ AI Content & Presentation Engines:** Long-form AI novel authoring platforms (`sea-novel-ai`) and prompt-to-slide presentation generators (`idea-to-presentation` with `pptxgenjs`).
-- **🧼 AI Vision Restoration:** Python-based AI watermark & object removal web applications and release pipelines (`WatermarkRemover-AI`, `AI-Remover`).
-- **🏢 SaaS Monorepos, Design & ERP:** Turborepo + `pnpm` multi-app workspaces, AI auto-sales platforms, Dockerized Directus CMS infrastructure, e-learning portals, and Odoo/PHP business suites.
+- **⚙️ Desktop, Systems & Hardware Companion:** Built **[GhostDroid](https://github.com/seven1106/ghostdroid)** (`Rust` + `Tauri v2` + `React` + `ADB/Scrcpy`) for headless Android control, one-click & auto-connect USB RNDIS tethering, screen-off mirroring, smart OTP/notification sync, two-way file transfers, and multi-device switching.
+- **🎬 AI Video, Storyboarding & Render Pipelines:** Created text-to-video and programmatic media studios including **[Seatek-T2V](https://github.com/seven1106/Seatek-T2V)** (`RunwayML` / `Runware` + `Capacitor`) alongside private Remotion, FFmpeg, Cloudflare Containers, and Gemini-powered video/livestream production suites (`openstory`, `sea-video-studio`, `ai-video-scene-composer`, `template-render-server`, `Seatek-Studio`, `seatek-ai-livestream`).
+- **✍️ AI Writing, Storytelling & Presentation Engines:** Developed cross-platform Gemini AI writing studio **[Seatek Magic Writer](https://github.com/seven1106/seatek-magic-writer)** (`Web` / `Electron` / `Android`), plus private long-form AI novel authoring (`sea-novel-ai`) and prompt-to-slide presentation (`idea-to-presentation`) platforms.
+- **🧼 AI Computer Vision & ML:** Built Python AI watermark/object removal suites (`WatermarkRemover-AI`, `AI-Remover`) as well as computer-vision and neural-network projects (**[Mask Detector](https://github.com/seven1106/Mask_detector)**, **[Age Predictor](https://github.com/seven1106/age_predictor_application)**, **[ANN Classifier](https://github.com/seven1106/ANN-Classifier)**).
+- **📱 Mobile & Full-Stack Web Applications:** Engineered Flutter apps with Clean Architecture & BLoC (**[Flutter BLoC TDD](https://github.com/seven1106/Flutter-BLoC-TDD-Clean-Architecture)**, **[Flutter E-Commerce](https://github.com/seven1106/Flutter-E-commerce-App)** + **[Node.js Server](https://github.com/seven1106/Nodejs-E-commerce-App-Server)**, **[Flutter Firebase Social](https://github.com/seven1106/FlutterFirebaseSocialApp)**), Kotlin Android (**[CTUT-Student](https://github.com/seven1106/CTUT-Student)**), and Java Spring commerce apps (**[Spring Store](https://github.com/seven1106/spring_store)**, **[Spring Food](https://github.com/seven1106/Spring-Food)**).
+- **🏢 SaaS Monorepos, Automation & Enterprise Systems:** Architected Turborepo + `pnpm` multi-app workspaces, AI auto-sales & design platforms, Dockerized Directus CMS infrastructure, e-learning portals, and custom Odoo/PHP business integrations.
 
 ---
 
