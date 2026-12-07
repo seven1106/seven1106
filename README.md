@@ -25,20 +25,20 @@
 
 <br />
 
-### 🚀 Projects Overview (Public & Private)
+### 🚀 Projects Overview
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>⚙️ Desktop, Systems &amp; Hardware Tools</h4>
       <p>
-        Built <strong><a href="https://github.com/seven1106/ghostdroid">GhostDroid</a></strong> (<code>Rust</code> · <code>Tauri v2</code> · <code>React</code> · <code>ADB/Scrcpy</code>) — a Windows companion app for headless Android phones featuring one-click &amp; auto-connect USB RNDIS tethering, screen-off mirroring, smart OTP/notification extraction, two-way file transfer, and multi-device switching.
+        Native Windows companion utilities built with <code>Rust</code>, <code>Tauri v2</code>, <code>React</code>, and <code>ADB/Scrcpy</code> — enabling headless Android control, automated USB RNDIS network tethering, screen-off mirroring, smart notification/OTP extraction, two-way file transfers, and multi-device management.
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>🎬 AI Video, Storyboarding &amp; Render Pipelines</h4>
       <p>
-        Created generative video &amp; media studios including <strong><a href="https://github.com/seven1106/Seatek-T2V">Seatek-T2V</a></strong> (<code>RunwayML</code> · <code>Runware</code> · <code>Capacitor</code>) plus private <code>Remotion</code>, <code>FFmpeg</code>, Cloudflare Containers, and Gemini-powered video/livestream production suites (<code>openstory</code>, <code>sea-video-studio</code>, <code>ai-video-scene-composer</code>, <code>template-render-server</code>, <code>Seatek-Studio</code>, <code>seatek-ai-livestream</code>).
+        End-to-end generative video and media production suites powered by <code>Google Gemini</code>, <code>RunwayML</code>, <code>Runware</code>, <code>Remotion</code>, <code>FFmpeg</code>, and <code>Cloudflare Containers</code> — covering text-to-video generation, AI scene composition, livestream tooling, and automated video render servers.
       </p>
     </td>
   </tr>
@@ -46,13 +46,13 @@
     <td width="50%" valign="top">
       <h4>✍️ AI Writing, Storytelling &amp; Slide Engines</h4>
       <p>
-        Developed cross-platform Gemini AI writing studio <strong><a href="https://github.com/seven1106/seatek-magic-writer">Seatek Magic Writer</a></strong> (<code>Web</code> · <code>Electron</code> · <code>Android</code>), alongside private long-form AI novel authoring (<code>sea-novel-ai</code>) and prompt-to-slide presentation (<code>idea-to-presentation</code>) platforms.
+        Cross-platform AI creative assistants running across <code>Web</code>, <code>Electron</code>, and <code>Android (Capacitor)</code> — spanning long-form AI novel &amp; content authoring platforms and prompt-to-slide presentation generators.
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>🧼 AI Computer Vision &amp; Machine Learning</h4>
       <p>
-        Built Python AI watermark &amp; object removal applications and release pipelines (<code>WatermarkRemover-AI</code>, <code>AI-Remover</code>), as well as computer-vision &amp; neural-network projects (<strong><a href="https://github.com/seven1106/Mask_detector">Mask Detector</a></strong>, <strong><a href="https://github.com/seven1106/age_predictor_application">Age Predictor</a></strong>, <strong><a href="https://github.com/seven1106/ANN-Classifier">ANN Classifier</a></strong>).
+        <code>Python</code> AI image/video restoration pipelines for watermark and object removal, alongside deep-learning and computer-vision models for face/mask detection, age estimation, and neural-network classification.
       </p>
     </td>
   </tr>
@@ -60,13 +60,13 @@
     <td width="50%" valign="top">
       <h4>📱 Mobile &amp; Full-Stack Web Applications</h4>
       <p>
-        Engineered Flutter apps with Clean Architecture &amp; BLoC (<strong><a href="https://github.com/seven1106/Flutter-BLoC-TDD-Clean-Architecture">BLoC TDD</a></strong>, <strong><a href="https://github.com/seven1106/Flutter-E-commerce-App">E-Commerce</a></strong> + <strong><a href="https://github.com/seven1106/Nodejs-E-commerce-App-Server">Node.js Server</a></strong>, <strong><a href="https://github.com/seven1106/FlutterFirebaseSocialApp">Firebase Social</a></strong>), Kotlin Android (<strong><a href="https://github.com/seven1106/CTUT-Student">CTUT-Student</a></strong>), and Java Spring apps (<strong><a href="https://github.com/seven1106/spring_store">Spring Store</a></strong>, <strong><a href="https://github.com/seven1106/Spring-Food">Spring Food</a></strong>).
+        Cross-platform mobile and web systems built with <code>Flutter (BLoC · TDD · Clean Architecture)</code>, <code>Kotlin Android</code>, <code>Node.js / Bun</code>, <code>Java Spring</code>, and <code>Firebase</code> — powering e-commerce platforms, real-time social apps, and student/healthcare portals.
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>🏢 SaaS Monorepos, Automation &amp; Enterprise</h4>
       <p>
-        Architected <code>Turborepo</code> + <code>pnpm</code> multi-app workspaces, AI auto-sales &amp; design platforms, Dockerized <code>Directus</code> CMS infrastructure, e-learning portals, and custom <code>Odoo</code> / <code>PHP</code> business integrations.
+        Scalable <code>Turborepo</code> + <code>pnpm</code> multi-app workspaces, AI auto-sales &amp; design automation platforms, Dockerized <code>Directus</code> headless CMS deployments, e-learning portals, and custom <code>Odoo</code> / <code>PHP</code> business integrations.
       </p>
     </td>
   </tr>

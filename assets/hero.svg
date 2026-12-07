@@ -156,7 +156,7 @@
       <circle cx="18" cy="16" r="5" fill="#fb7185" />
       <circle cx="35" cy="16" r="5" fill="#fbbf24" />
       <circle cx="52" cy="16" r="5" fill="#34d399" />
-      <text x="164" y="20" class="mono" fill="#64748b" font-size="11.5">seven@ghostdroid ~ zsh</text>
+      <text x="164" y="20" class="mono" fill="#64748b" font-size="11.5">seven@vietnam ~ zsh</text>
 
       <!-- Terminal Body -->
       <g transform="translate(20, 56)">
